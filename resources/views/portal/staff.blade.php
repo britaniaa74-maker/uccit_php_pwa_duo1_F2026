@@ -1,0 +1,4 @@
+@extends('portal.layout')
+@section('content')
+<h2>Faculty & Staff Directory</h2><p class="directory-note">Meet the members of our Information Technology Department. Demonstration profiles.</p><div class="staff-container">@forelse($staff as $person)<article class="staff-card"><img class="staff-photo" src="{{ asset('storage/'.$person->photo) }}" alt="Illustrative staff portrait"><h3>{{ $person->name }}</h3><p><strong>Position:</strong> {{ $person->position }}</p><p><strong>Phone:</strong> <a href="tel:{{ $person->phone }}">{{ $person->phone }}</a></p><p><strong>Email:</strong> <a href="mailto:{{ $person->email }}">{{ $person->email }}</a></p></article>@empty<p>No staff members available.</p>@endforelse</div>
+@endsection

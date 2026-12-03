@@ -1,0 +1,4 @@
+@extends('portal.layout')
+@section('content')
+<h1>Social media</h1><p>Connect with UCC. Embedded content may require an internet connection or platform login.</p><div class="grid"><article class="tile"><h2>Facebook</h2><iframe title="Facebook" loading="lazy" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fuccjamaica&amp;tabs=timeline&amp;width=300&amp;height=400" width="300" height="400"></iframe><a href="https://www.facebook.com/uccjamaica">Open Facebook</a></article><article class="tile"><h2>X</h2><a class="twitter-timeline" data-height="400" href="https://twitter.com/uccjamaica">UCC on X</a><script async src="https://platform.twitter.com/widgets.js"></script></article><article class="tile"><h2>Instagram</h2><iframe title="Instagram" loading="lazy" src="https://www.instagram.com/uccjamaica/embed/" width="300" height="400"></iframe><a href="https://www.instagram.com/uccjamaica/">Open Instagram</a></article></div>
+@endsection

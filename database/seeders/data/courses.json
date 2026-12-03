@@ -1,0 +1,72 @@
+[
+  {
+    "code": "ITT101",
+    "name": "Introduction to Information Technology",
+    "credits": 3,
+    "prerequisites": "None",
+    "description": "An introduction to information technology, computer systems and digital technologies."
+  },
+  {
+    "code": "ITT102",
+    "name": "Computer Programming I",
+    "credits": 3,
+    "prerequisites": "None",
+    "description": "Introduction to programming concepts, algorithms and problem solving."
+  },
+  {
+    "code": "ITT201",
+    "name": "Database Management Systems",
+    "credits": 3,
+    "prerequisites": "ITT102",
+    "description": "Study of relational databases, SQL, database design and management."
+  },
+  {
+    "code": "ITT202",
+    "name": "Web Development I",
+    "credits": 3,
+    "prerequisites": "ITT102",
+    "description": "Introduction to HTML, CSS and JavaScript for website development."
+  },
+  {
+    "code": "ITT203",
+    "name": "Computer Networking",
+    "credits": 3,
+    "prerequisites": "ITT101",
+    "description": "Fundamentals of computer networks, protocols and network administration."
+  },
+  {
+    "code": "ITT301",
+    "name": "Object Oriented Programming",
+    "credits": 3,
+    "prerequisites": "ITT102",
+    "description": "Study of object-oriented programming principles and software development."
+  },
+  {
+    "code": "ITT302",
+    "name": "Systems Analysis and Design",
+    "credits": 3,
+    "prerequisites": "ITT101",
+    "description": "Analysis, design and development of information systems."
+  },
+  {
+    "code": "ITT303",
+    "name": "Cybersecurity Fundamentals",
+    "credits": 3,
+    "prerequisites": "ITT203",
+    "description": "Introduction to information security, threats and security practices."
+  },
+  {
+    "code": "ITT401",
+    "name": "Cloud Computing",
+    "credits": 3,
+    "prerequisites": "ITT203",
+    "description": "Introduction to cloud platforms, services and cloud infrastructure."
+  },
+  {
+    "code": "ITT402",
+    "name": "Project Management in IT",
+    "credits": 3,
+    "prerequisites": "ITT302",
+    "description": "Principles and practices of managing information technology projects."
+  }
+]

@@ -1,0 +1,8 @@
+<?php
+namespace App\Models;
+use Illuminate\Database\Eloquent\Model;
+class Staff extends Model {
+ protected $table = 'staff';
+ public $timestamps = false;
+ protected $fillable = ["name", "position", "phone", "email", "photo"];
+}

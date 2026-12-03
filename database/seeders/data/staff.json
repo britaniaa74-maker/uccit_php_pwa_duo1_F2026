@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Dr. Ian Seymour",
+    "position": "Head of Department",
+    "phone": "876-555-0101",
+    "email": "Iseymour@ucconline.ucc.edu.jm",
+    "photo": "staff_1.png"
+  },
+  {
+    "name": "Mrs. Sarah Williams",
+    "position": "Senior Lecturer",
+    "phone": "876-555-0102",
+    "email": "swilliams@ucconline.ucc.edu.jm",
+    "photo": "staff_2.png"
+  },
+  {
+    "name": "Mr. Neil Campbell",
+    "position": "Lecturer",
+    "phone": "876-555-0103",
+    "email": "NCampbell@ucconline.ucc.edu.jm",
+    "photo": "staff_3.png"
+  },
+  {
+    "name": "Ms. Amanda Clarke",
+    "position": "IT Technician",
+    "phone": "876-555-0104",
+    "email": "aclarke@ucconline.ucc.edu.jm",
+    "photo": "staff_4.png"
+  },
+  {
+    "name": "Mr. James Thompson",
+    "position": "Lecturer",
+    "phone": "876-555-0105",
+    "email": "jthompson@ucconline.ucc.edu.jm",
+    "photo": "staff_5.png"
+  }
+]
